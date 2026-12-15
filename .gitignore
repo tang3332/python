@@ -1,3 +1,15 @@
 __pycache__/
 .ipynb_checkpoints/
 .workbuddy/
+mobydick*
+x??
+part-*
+post_processing_file.txt
+rows.txt
+file_row_processing.sh
+Chinook_Sqlite.sqlite
+big10.db
+data/
+runs/
+exp01_data/
+*.pdf
