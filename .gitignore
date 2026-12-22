@@ -13,3 +13,5 @@ data/
 runs/
 exp01_data/
 *.pdf
+exp08_env/
+hw07_env/
